@@ -1,7 +1,9 @@
 .a {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   align-items: center;
+  box-sizing: border-box;
+  padding: 40px 50px;
 }
 
 .a-left {
@@ -15,6 +17,7 @@
 
 .a-right {
   flex: 1;
+  padding-right: 20px;
 }
 
 .a-card.bg {

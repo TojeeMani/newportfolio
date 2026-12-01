@@ -56,7 +56,7 @@ const Contact = () => {
             </div>
             <div className="c-info-item">
               <img className="c-icon" src={Email} alt="" />
-              tojeemani8@gmail.com
+              manitojee@gmail.com
             </div>
             <div className="c-info-item">
               <img className="c-icon" src={Address} alt="" />
@@ -64,16 +64,16 @@ const Contact = () => {
             </div>
             <div className="c-info-item">
               <a 
-                href={process.env.PUBLIC_URL + "/tojee.pdf"} 
-                download="tojee_resume.pdf" 
+                href={process.env.PUBLIC_URL + "/resume_tojeee_mani.pdf"} 
+                download="resume_tojeee_mani.pdf" 
                 className="resume-download"
                 onClick={(e) => {
                   // Prevent default behavior
                   e.preventDefault();
                   // Create a link element
                   const link = document.createElement('a');
-                  link.href = process.env.PUBLIC_URL + "/tojee.pdf";
-                  link.download = "tojee_resume.pdf";
+                  link.href = process.env.PUBLIC_URL + "/resume_tojeee_mani.pdf";
+                  link.download = "resume_tojeee_mani.pdf";
                   // Append to body, click, and remove
                   document.body.appendChild(link);
                   link.click();

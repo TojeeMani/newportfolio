@@ -20,16 +20,16 @@ const Intro = () => {
           <h1 className="i-name">Tojee Mani</h1>
           <div className="i-title">
             <div className="i-title-wrapper">
+              <div className="i-title-item">Software Developer</div>
               <div className="i-title-item">Full Stack Developer</div>
-              <div className="i-title-item">Full Stack Developer</div>
-              <div className="i-title-item">Full Stack Developer</div>
-              <div className="i-title-item">Full Stack Developer</div>
-              <div className="i-title-item">Full Stack Developer</div>
+              <div className="i-title-item">AI &amp; LLM Developer</div>
+              <div className="i-title-item">Cloud Enthusiast</div>
+              <div className="i-title-item">Software Developer</div>
             </div>
           </div>
           <p className="i-desc">
-            Hey, it's me, Tojee. I'm a final year
-            MCA student with a strong focus on Full Stack Development.
+            MCA graduate with hands-on experience in full-stack development,
+            Python, AI tools, cloud platforms, and database-driven applications.
           </p>
         </div>
         <svg

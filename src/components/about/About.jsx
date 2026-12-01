@@ -8,23 +8,20 @@ const About = () => {
   const darkMode = theme.state.darkMode;
 
   const skills = {
-    languages: ["JavaScript", "PHP", "JSX", "HTML", "CSS"],
-    frameworks: ["React.js", "R", "Node.js", "Python", "Django"],
-    libraries: [
-      "Tailwind", "Zustand", "React-router", "Stripe",
-      "Bootstrap", "Material UI", "SCSS", "Unit test"
-    ],
-    cloud: ["AWS-Lambda", "AWS-Cognito"],
-    devTools: ["Visual Studio code", "Git", "Gitlab", "React-dev tools"],
-    backendAndApi: ["REST API", "Authentication (OAuth)", "API Integration"],
-    databases: ["MongoDB", "MySQL"]
+    languages: ["Python", "Java", "JavaScript", "C", "PHP"],
+    web: ["HTML5", "CSS3", "REST APIs", "JSON"],
+    frameworks: ["React.js", "Node.js", "Django", "Express.js"],
+    ai: ["AI", "LLM", "Prompt Engineering", "NLP", "RAG", "LangChain", "Claude AI"],
+    cloud: ["Docker", "Kubernetes", "SAP AI Core", "Cloud Platforms", "CI/CD"],
+    devTools: ["GitHub", "Data Structures", "Algorithms", "OOP"],
+    databases: ["MongoDB", "SQL", "PostgreSQL"]
   };
 
   const skillLabels = {
     languages: "Languages",
+    web: "Web Development",
     frameworks: "Frameworks",
-    libraries: "Libraries",
-    backendAndApi: "Backend and API",
+    ai: "AI / Machine Learning",
     cloud: "Cloud",
     devTools: "Dev Tools",
     databases: "Databases"
@@ -41,12 +38,15 @@ const About = () => {
       <div className="a-right">
         <h1 className="a-title">About Me</h1>
         <p className="a-desc">
-          A highly skilled software professional with a focus on delivering robust React applications. Proven ability to create dynamic and responsive web interfaces, ensuring seamless user experiences. Committed to team collaboration and adaptability, showcasing expertise in JavaScript, HTML, and CSS.
+          MCA graduate from Amal Jyothi College of Engineering with hands-on experience
+          in full-stack development, Python scripting, and database-driven applications.
+          Certified Kubernetes Administrator and Oracle Generative AI Professional with
+          practical experience in cloud platforms, AI tools, and containerized environments.
         </p>
 
         <div style={{ marginTop: "15px" }}>
           <h1 className="a-title">Skills</h1>
-          <p className="a-desc">
+          <div className="a-desc">
             <ul style={{ color: darkMode ? "#9f8ed7" : "#333" }}>
               {Object.keys(skillLabels).map((key) => (
                 <li key={key}>
@@ -54,7 +54,7 @@ const About = () => {
                 </li>
               ))}
             </ul>
-          </p>
+          </div>
         </div>
       </div>
     </div>
